@@ -8,7 +8,8 @@
     "description": "Client-side item preview mod for LeviLamina Client (Shulker Box contents on hover)",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "utility"
     ]
   },
   "variants": [
